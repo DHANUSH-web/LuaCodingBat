@@ -143,4 +143,11 @@ ltest.run_test("notAlone", {
     { core.notAlone({ 3, 4 }, 3), { 3, 4 } },
 })
 
+-- CodingBat: zeroFront
+ltest.run_test("zeroFront", {
+    { core.zeroFront({ 1, 0, 0, 1 }), { 0, 0, 1, 1 } },
+    { core.zeroFront({ 0, 1, 1, 0, 1 }), { 0, 0, 1, 1, 1 } },
+    { core.zeroFront({ 1, 0 }), { 0, 1 } },
+})
+
 ltest.finish()

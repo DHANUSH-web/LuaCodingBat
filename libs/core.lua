@@ -268,5 +268,20 @@ function core.notAlone(nums, val)
     return nums
 end
 
+-- CodingBat: zeroFront
+function core.zeroFront(nums)
+    local idx = 1
+
+    for i = 1, #nums do
+        if nums[i] == 0 then
+            nums[i] = nums[idx]
+            nums[idx] = 0
+            idx = idx + 1
+        end
+    end
+
+    return nums
+end
+
 -- CodingBat: END
 return core

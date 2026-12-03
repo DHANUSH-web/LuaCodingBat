@@ -150,4 +150,11 @@ ltest.run_test("zeroFront", {
     { core.zeroFront({ 1, 0 }), { 0, 1 } },
 })
 
+-- CodingBat: withoutTen
+ltest.run_test("withoutTen", {
+    { core.withoutTen({ 1, 10, 10, 2 }), { 1, 2, 0, 0 } },
+    { core.withoutTen({ 10, 2, 10 }), { 2, 0, 0 } },
+    { core.withoutTen({ 1, 99, 10 }), { 1, 99, 0 } },
+})
+
 ltest.finish()

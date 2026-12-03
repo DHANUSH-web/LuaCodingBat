@@ -283,5 +283,23 @@ function core.zeroFront(nums)
     return nums
 end
 
+-- CodingBat: withoutTen
+function core.withoutTen(nums)
+    local n = 1
+
+    for i = 1, #nums do
+        if nums[i] ~= 10 then
+            nums[n] = nums[i]
+            n = n + 1
+        end
+
+        if i >= n then
+            nums[i] = 0
+        end
+    end
+
+    return nums
+end
+
 -- CodingBat: END
 return core
